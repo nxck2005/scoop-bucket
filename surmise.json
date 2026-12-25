@@ -1,17 +1,17 @@
 {
-  "version": "0.12.5",
+  "version": "0.12.6",
   "description": "A word game for the terminal. Fast, themeable, remembers where you left off.",
   "homepage": "https://github.com/nxck2005/surmise",
   "license": "MIT",
   "notes": "Play: run 'surmise' in any terminal.",
   "architecture": {
     "64bit": {
-      "url": "https://github.com/nxck2005/surmise/releases/download/v0.12.5/surmise_0.12.5_windows_amd64.zip",
-      "hash": "ae1966c6566c9d0e9a89323d74d43aeb1be7f9903493c8ab397a0605e0910304"
+      "url": "https://github.com/nxck2005/surmise/releases/download/v0.12.6/surmise_0.12.6_windows_amd64.zip",
+      "hash": "9d4de97bd4c05c4520ac595b01d52947447b06140840a99ab9569f620ce29cda"
     },
     "arm64": {
-      "url": "https://github.com/nxck2005/surmise/releases/download/v0.12.5/surmise_0.12.5_windows_arm64.zip",
-      "hash": "dc873ec34ad7bf644175ec8dd32ba3660c803423d0a61c65612d6198ebd306fd"
+      "url": "https://github.com/nxck2005/surmise/releases/download/v0.12.6/surmise_0.12.6_windows_arm64.zip",
+      "hash": "40ab0163e5c267bb9e6e6a84d80fd26c370120e7e2246bc857b839b7f51a3ce6"
     }
   },
   "bin": "surmise.exe",
